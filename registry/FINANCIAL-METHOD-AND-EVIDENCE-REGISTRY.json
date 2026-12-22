@@ -1,0 +1,1198 @@
+{
+  "registry_id": "CORI-FIMER",
+  "title": "Financial Intelligence Method and Evidence Registry",
+  "version": "0.1.0",
+  "date": "2026-12-22",
+  "status": "proposed seed registry; synthetic demonstrations only",
+  "language": "en",
+  "source_documents": [
+    "../papers/CORI-018-Five-Financial-Intelligence-Machines.md",
+    "../papers/CORI-019-Perspective-Specific-Comparative-Advantages.md",
+    "../papers/CORI-021-Financial-Method-and-Evidence-Registry.md",
+    "../examples/EX-007-Five-Perspectives-on-One-Market-Event.md",
+    "CORE-CONCEPTS-AND-STRUCTURAL-ALGORITHMS.md"
+  ],
+  "policies": {
+    "identity": "Stable IDs; method identity is the pair method_id and version. Never overwrite historical versions.",
+    "time": "Use only evidence available at decision cutoff; later observations are retrospective only. Synthetic day indices are not calendar timestamps.",
+    "evidence": "Retain favorable, unfavorable, inconclusive and contradictory evidence; shared provenance groups are not independent confirmations.",
+    "comparison": "Compare only within a qualified subject, perspective, horizon, baseline and loss unit; no global ranking.",
+    "authorization": "Inheritance qualification never grants execution authorization.",
+    "missing": "null means unknown or not evaluated, never zero or passed.",
+    "lineage": "Parent references require version and qualified component scope; no automatic inheritance.",
+    "terminology": {
+      "MTE": "Minimal Threshold Evolution",
+      "MET": "Method Evolution and Transfer"
+    },
+    "evidence_kinds": [
+      "conceptual-proposal",
+      "synthetic-demonstration",
+      "historical-descriptive",
+      "retrospective-comparative",
+      "chronological-out-of-sample",
+      "causally-informative"
+    ],
+    "inheritance_dispositions": [
+      "FULL",
+      "PARTIAL",
+      "CONDITIONAL",
+      "DEFER",
+      "REJECT"
+    ]
+  },
+  "episodes": [
+    {
+      "episode_id": "SYN-MKT-007",
+      "synthetic": true,
+      "decision_day": 3,
+      "trigger": "fictional credit warning",
+      "observations": [
+        {
+          "day": 0,
+          "price_index": 100,
+          "credit_spread_bp": 100,
+          "volume_ratio": 1,
+          "stressed_loss": 8,
+          "available_day": 0
+        },
+        {
+          "day": 1,
+          "price_index": 95,
+          "credit_spread_bp": 125,
+          "volume_ratio": 1.4,
+          "stressed_loss": 10,
+          "available_day": 1
+        },
+        {
+          "day": 2,
+          "price_index": 85,
+          "credit_spread_bp": 160,
+          "volume_ratio": 2,
+          "stressed_loss": 15,
+          "available_day": 2
+        },
+        {
+          "day": 3,
+          "price_index": 75,
+          "credit_spread_bp": 190,
+          "volume_ratio": 2.8,
+          "stressed_loss": 18,
+          "available_day": 3
+        },
+        {
+          "day": 4,
+          "price_index": 78,
+          "credit_spread_bp": 185,
+          "volume_ratio": 2.1,
+          "stressed_loss": 17,
+          "available_day": 4
+        },
+        {
+          "day": 5,
+          "price_index": 82,
+          "credit_spread_bp": 170,
+          "volume_ratio": 1.6,
+          "stressed_loss": 14,
+          "available_day": 5
+        }
+      ],
+      "additional_observations": [
+        {
+          "day": 3,
+          "available_day": 3,
+          "funding_feedback_index": 1.6
+        }
+      ],
+      "decision_vip_sequence": [
+        "TRIGGER",
+        "ONSET",
+        "ACCELERATION",
+        "THRESHOLD-CROSSING"
+      ],
+      "retrospective_events": [
+        {
+          "event": "REBOUND",
+          "available_day": 4
+        }
+      ],
+      "anchor_day": 0,
+      "price_anchor_delta": -25,
+      "price_adjacent_deltas": [
+        -5,
+        -10,
+        -10
+      ],
+      "source": "EX-007 sections 3–4"
+    },
+    {
+      "episode_id": "SYN-QUAL-021",
+      "synthetic": true,
+      "decision_day": 0,
+      "subject_profile": {
+        "max_horizon_days": 10,
+        "modeled_upper_loss_limit": 100,
+        "loss_unit": "synthetic cost units"
+      },
+      "baseline": {
+        "loss_point": 100,
+        "loss_interval": [
+          90,
+          110
+        ],
+        "horizon_days": 0
+      },
+      "source": "CORI-021 sections 10–11"
+    }
+  ],
+  "perspectives": [
+    {
+      "perspective_id": "intrinsic-value",
+      "name": "Business value and patient capital",
+      "public_conceptual_inspiration": "Warren Buffett",
+      "attribution_scope": "stylized research seed, not verified proprietary method or performance",
+      "episode_id": "SYN-MKT-007",
+      "granularity": "episode / day 3",
+      "reference_structure": {
+        "semantic_type": "valuation estimate",
+        "observation_name": "price index",
+        "observation": 75,
+        "lower": 90,
+        "upper": 110,
+        "unit": "index points",
+        "available_day": 3,
+        "calibrated": false
+      },
+      "observed_residual": -15,
+      "archive_node_id": "NODE-P1-DEMO",
+      "cross_perspective_alignment": "not qualified"
+    },
+    {
+      "perspective_id": "reflexivity",
+      "name": "Reflexivity and endogenous reference",
+      "public_conceptual_inspiration": "George Soros",
+      "attribution_scope": "stylized research seed, not verified proprietary method or performance",
+      "episode_id": "SYN-MKT-007",
+      "granularity": "episode / day 3",
+      "reference_structure": {
+        "semantic_type": "feedback proxy",
+        "observation_name": "funding feedback index",
+        "observation": 1.6,
+        "lower": 0.8,
+        "upper": 1.2,
+        "unit": "dimensionless",
+        "available_day": 3,
+        "calibrated": false
+      },
+      "observed_residual": 0.4,
+      "archive_node_id": "NODE-P2-DEMO",
+      "cross_perspective_alignment": "not qualified"
+    },
+    {
+      "perspective_id": "macro-risk",
+      "name": "Macro-cycle and risk organization",
+      "public_conceptual_inspiration": "Ray Dalio",
+      "attribution_scope": "stylized research seed, not verified proprietary method or performance",
+      "episode_id": "SYN-MKT-007",
+      "granularity": "episode / day 3",
+      "reference_structure": {
+        "semantic_type": "regime reference",
+        "observation_name": "credit spread",
+        "observation": 190,
+        "lower": 90,
+        "upper": 130,
+        "unit": "basis points",
+        "available_day": 3,
+        "calibrated": false
+      },
+      "observed_residual": 60,
+      "archive_node_id": "NODE-P3-DEMO",
+      "cross_perspective_alignment": "not qualified"
+    },
+    {
+      "perspective_id": "statistical-residual",
+      "name": "Statistical residual and systematic response",
+      "public_conceptual_inspiration": "Jim Simons",
+      "attribution_scope": "stylized research seed, not verified proprietary method or performance",
+      "episode_id": "SYN-MKT-007",
+      "granularity": "episode / day 3",
+      "reference_structure": {
+        "semantic_type": "statistical band",
+        "observation_name": "three-day return",
+        "observation": -25,
+        "lower": -12,
+        "upper": 12,
+        "unit": "percentage points",
+        "available_day": 3,
+        "calibrated": false
+      },
+      "observed_residual": -13,
+      "archive_node_id": "NODE-P4-DEMO",
+      "cross_perspective_alignment": "not qualified"
+    },
+    {
+      "perspective_id": "portfolio-exposure",
+      "name": "Portfolio and platform intelligence",
+      "public_conceptual_inspiration": "BlackRock (institution)",
+      "attribution_scope": "stylized research seed, not verified proprietary method or performance",
+      "episode_id": "SYN-MKT-007",
+      "granularity": "episode / day 3",
+      "reference_structure": {
+        "semantic_type": "subject tolerance",
+        "observation_name": "stressed portfolio loss",
+        "observation": 18,
+        "lower": 0,
+        "upper": 12,
+        "unit": "synthetic loss units",
+        "available_day": 3,
+        "calibrated": false
+      },
+      "observed_residual": 6,
+      "archive_node_id": "NODE-P5-DEMO",
+      "cross_perspective_alignment": "not qualified"
+    }
+  ],
+  "methods": [
+    {
+      "method_id": "FIMER-001",
+      "version": "0.1.0",
+      "parent_method_ids": [],
+      "perspective": "intrinsic-value",
+      "episode_ids": [
+        "SYN-MKT-007"
+      ],
+      "subject_profile": "domain-specific subject to be specified",
+      "reference_structure": "intrinsic-value",
+      "observed_residual": {
+        "perspective_id": "intrinsic-value"
+      },
+      "inertia_profile": {
+        "status": "unresolved",
+        "causal_attribution": null
+      },
+      "response_method": {
+        "purpose": "Refresh reference valuation and test capital endurance",
+        "required_inputs": [
+          "valuation uncertainty",
+          "liquidity",
+          "holding horizon"
+        ],
+        "procedure": [
+          "Acquire as-of-time inputs",
+          "Build and qualify local reference",
+          "Localize comparable episodes",
+          "Evaluate hard gates and uncertainty",
+          "Return candidate or defer/reject; verify independently"
+        ],
+        "output": "research candidate, not trade instruction",
+        "generation_responsibility": "domain method provider",
+        "execution_responsibility": "separately authorized executor",
+        "verification_responsibility": "independent evaluator"
+      },
+      "qualification_conditions": "Q-001",
+      "failure_boundaries": [
+        "fundamental impairment",
+        "insufficient capital endurance"
+      ],
+      "outcome_evidence": [
+        "EV-001"
+      ],
+      "evidence_provenance": {
+        "evidence_ids": [
+          "EV-001"
+        ],
+        "independent_empirical_evidence": false
+      },
+      "validation_status": "proposed",
+      "execution_authorized": false
+    },
+    {
+      "method_id": "FIMER-002",
+      "version": "0.1.0",
+      "parent_method_ids": [],
+      "perspective": "reflexivity",
+      "episode_ids": [
+        "SYN-MKT-007"
+      ],
+      "subject_profile": "domain-specific subject to be specified",
+      "reference_structure": "reflexivity",
+      "observed_residual": {
+        "perspective_id": "reflexivity"
+      },
+      "inertia_profile": {
+        "status": "unresolved",
+        "causal_attribution": null
+      },
+      "response_method": {
+        "purpose": "Test feedback hypotheses and reference sensitivity",
+        "required_inputs": [
+          "causal identification",
+          "feedback regime",
+          "reversibility"
+        ],
+        "procedure": [
+          "Acquire as-of-time inputs",
+          "Build and qualify local reference",
+          "Localize comparable episodes",
+          "Evaluate hard gates and uncertainty",
+          "Return candidate or defer/reject; verify independently"
+        ],
+        "output": "research candidate, not trade instruction",
+        "generation_responsibility": "domain method provider",
+        "execution_responsibility": "separately authorized executor",
+        "verification_responsibility": "independent evaluator"
+      },
+      "qualification_conditions": "Q-002",
+      "failure_boundaries": [
+        "confounding",
+        "feedback regime change"
+      ],
+      "outcome_evidence": [
+        "EV-002"
+      ],
+      "evidence_provenance": {
+        "evidence_ids": [
+          "EV-002"
+        ],
+        "independent_empirical_evidence": false
+      },
+      "validation_status": "proposed",
+      "execution_authorized": false
+    },
+    {
+      "method_id": "FIMER-003",
+      "version": "0.1.0",
+      "parent_method_ids": [],
+      "perspective": "macro-risk",
+      "episode_ids": [
+        "SYN-MKT-007"
+      ],
+      "subject_profile": "domain-specific subject to be specified",
+      "reference_structure": "macro-risk",
+      "observed_residual": {
+        "perspective_id": "macro-risk"
+      },
+      "inertia_profile": {
+        "status": "unresolved",
+        "causal_attribution": null
+      },
+      "response_method": {
+        "purpose": "Reassess exposure across credit scenarios",
+        "required_inputs": [
+          "regime comparability",
+          "funding",
+          "correlation stability"
+        ],
+        "procedure": [
+          "Acquire as-of-time inputs",
+          "Build and qualify local reference",
+          "Localize comparable episodes",
+          "Evaluate hard gates and uncertainty",
+          "Return candidate or defer/reject; verify independently"
+        ],
+        "output": "research candidate, not trade instruction",
+        "generation_responsibility": "domain method provider",
+        "execution_responsibility": "separately authorized executor",
+        "verification_responsibility": "independent evaluator"
+      },
+      "qualification_conditions": "Q-003",
+      "failure_boundaries": [
+        "regime break",
+        "funding constraint"
+      ],
+      "outcome_evidence": [
+        "EV-003"
+      ],
+      "evidence_provenance": {
+        "evidence_ids": [
+          "EV-003"
+        ],
+        "independent_empirical_evidence": false
+      },
+      "validation_status": "proposed",
+      "execution_authorized": false
+    },
+    {
+      "method_id": "FIMER-004",
+      "version": "0.1.0",
+      "parent_method_ids": [],
+      "perspective": "statistical-residual",
+      "episode_ids": [
+        "SYN-MKT-007"
+      ],
+      "subject_profile": "domain-specific subject to be specified",
+      "reference_structure": "statistical-residual",
+      "observed_residual": {
+        "perspective_id": "statistical-residual"
+      },
+      "inertia_profile": {
+        "status": "unresolved",
+        "causal_attribution": null
+      },
+      "response_method": {
+        "purpose": "Test trajectory association out of sample",
+        "required_inputs": [
+          "data quality",
+          "costs",
+          "capacity",
+          "chronological validation"
+        ],
+        "procedure": [
+          "Acquire as-of-time inputs",
+          "Build and qualify local reference",
+          "Localize comparable episodes",
+          "Evaluate hard gates and uncertainty",
+          "Return candidate or defer/reject; verify independently"
+        ],
+        "output": "research candidate, not trade instruction",
+        "generation_responsibility": "domain method provider",
+        "execution_responsibility": "separately authorized executor",
+        "verification_responsibility": "independent evaluator"
+      },
+      "qualification_conditions": "Q-004",
+      "failure_boundaries": [
+        "look-ahead leakage",
+        "unstable association"
+      ],
+      "outcome_evidence": [
+        "EV-004"
+      ],
+      "evidence_provenance": {
+        "evidence_ids": [
+          "EV-004"
+        ],
+        "independent_empirical_evidence": false
+      },
+      "validation_status": "proposed",
+      "execution_authorized": false
+    },
+    {
+      "method_id": "FIMER-005",
+      "version": "0.1.0",
+      "parent_method_ids": [],
+      "perspective": "portfolio-exposure",
+      "episode_ids": [
+        "SYN-MKT-007"
+      ],
+      "subject_profile": "domain-specific subject to be specified",
+      "reference_structure": "portfolio-exposure",
+      "observed_residual": {
+        "perspective_id": "portfolio-exposure"
+      },
+      "inertia_profile": {
+        "status": "unresolved",
+        "causal_attribution": null
+      },
+      "response_method": {
+        "purpose": "Reassess aggregated exposure and liquidity constraints",
+        "required_inputs": [
+          "mandate",
+          "common exposures",
+          "liquidity"
+        ],
+        "procedure": [
+          "Acquire as-of-time inputs",
+          "Build and qualify local reference",
+          "Localize comparable episodes",
+          "Evaluate hard gates and uncertainty",
+          "Return candidate or defer/reject; verify independently"
+        ],
+        "output": "research candidate, not trade instruction",
+        "generation_responsibility": "domain method provider",
+        "execution_responsibility": "separately authorized executor",
+        "verification_responsibility": "independent evaluator"
+      },
+      "qualification_conditions": "Q-005",
+      "failure_boundaries": [
+        "mandate conflict",
+        "unmodeled concentration"
+      ],
+      "outcome_evidence": [
+        "EV-005"
+      ],
+      "evidence_provenance": {
+        "evidence_ids": [
+          "EV-005"
+        ],
+        "independent_empirical_evidence": false
+      },
+      "validation_status": "proposed",
+      "execution_authorized": false
+    },
+    {
+      "method_id": "FIMER-DEMO-001",
+      "version": "0.1.0",
+      "parent_method_ids": [],
+      "perspective": "statistical-residual",
+      "episode_ids": [
+        "SYN-QUAL-021"
+      ],
+      "subject_profile": "SYN-QUAL-021",
+      "reference_structure": null,
+      "observed_residual": null,
+      "inertia_profile": null,
+      "response_method": {
+        "purpose": "fictional bounded response A",
+        "required_horizon_days": 180,
+        "procedure": null
+      },
+      "qualification_conditions": "Q-DEMO-A",
+      "failure_boundaries": [
+        "incompatible horizon",
+        "modeled loss bound exceeded",
+        "unavailable prerequisites"
+      ],
+      "outcome_evidence": [
+        "EV-DEMO-A"
+      ],
+      "evidence_provenance": {
+        "evidence_ids": [
+          "EV-DEMO-A"
+        ],
+        "independent_empirical_evidence": false
+      },
+      "validation_status": "rejected-in-demo",
+      "execution_authorized": false
+    },
+    {
+      "method_id": "FIMER-DEMO-002",
+      "version": "0.1.0",
+      "parent_method_ids": [],
+      "perspective": "statistical-residual",
+      "episode_ids": [
+        "SYN-QUAL-021"
+      ],
+      "subject_profile": "SYN-QUAL-021",
+      "reference_structure": null,
+      "observed_residual": null,
+      "inertia_profile": null,
+      "response_method": {
+        "purpose": "fictional bounded response B",
+        "required_horizon_days": 5,
+        "procedure": null
+      },
+      "qualification_conditions": "Q-DEMO-B",
+      "failure_boundaries": [
+        "incompatible horizon",
+        "modeled loss bound exceeded",
+        "unavailable prerequisites"
+      ],
+      "outcome_evidence": [
+        "EV-DEMO-B"
+      ],
+      "evidence_provenance": {
+        "evidence_ids": [
+          "EV-DEMO-B"
+        ],
+        "independent_empirical_evidence": false
+      },
+      "validation_status": "candidate",
+      "execution_authorized": false
+    },
+    {
+      "method_id": "FIMER-DEMO-003",
+      "version": "0.1.0",
+      "parent_method_ids": [],
+      "perspective": "statistical-residual",
+      "episode_ids": [
+        "SYN-QUAL-021"
+      ],
+      "subject_profile": "SYN-QUAL-021",
+      "reference_structure": null,
+      "observed_residual": null,
+      "inertia_profile": null,
+      "response_method": {
+        "purpose": "fictional bounded response C",
+        "required_horizon_days": 3,
+        "procedure": null
+      },
+      "qualification_conditions": "Q-DEMO-C",
+      "failure_boundaries": [
+        "incompatible horizon",
+        "modeled loss bound exceeded",
+        "unavailable prerequisites"
+      ],
+      "outcome_evidence": [
+        "EV-DEMO-C"
+      ],
+      "evidence_provenance": {
+        "evidence_ids": [
+          "EV-DEMO-C"
+        ],
+        "independent_empirical_evidence": false
+      },
+      "validation_status": "rejected-in-demo",
+      "execution_authorized": false
+    }
+  ],
+  "qualifications": [
+    {
+      "qualification_id": "Q-001",
+      "method_id": "FIMER-001",
+      "method_version": "0.1.0",
+      "hard_prerequisites": [
+        {
+          "condition": "valuation uncertainty",
+          "status": "unknown"
+        },
+        {
+          "condition": "liquidity",
+          "status": "unknown"
+        },
+        {
+          "condition": "holding horizon",
+          "status": "unknown"
+        }
+      ],
+      "positive_ccc": [],
+      "negative_ccc": [],
+      "qualification_residuals": [
+        "valuation uncertainty",
+        "liquidity",
+        "holding horizon"
+      ],
+      "disposition": "DEFER",
+      "inherited_components": [],
+      "execution_authorized": false
+    },
+    {
+      "qualification_id": "Q-002",
+      "method_id": "FIMER-002",
+      "method_version": "0.1.0",
+      "hard_prerequisites": [
+        {
+          "condition": "causal identification",
+          "status": "unknown"
+        },
+        {
+          "condition": "feedback regime",
+          "status": "unknown"
+        },
+        {
+          "condition": "reversibility",
+          "status": "unknown"
+        }
+      ],
+      "positive_ccc": [],
+      "negative_ccc": [],
+      "qualification_residuals": [
+        "causal identification",
+        "feedback regime",
+        "reversibility"
+      ],
+      "disposition": "DEFER",
+      "inherited_components": [],
+      "execution_authorized": false
+    },
+    {
+      "qualification_id": "Q-003",
+      "method_id": "FIMER-003",
+      "method_version": "0.1.0",
+      "hard_prerequisites": [
+        {
+          "condition": "regime comparability",
+          "status": "unknown"
+        },
+        {
+          "condition": "funding",
+          "status": "unknown"
+        },
+        {
+          "condition": "correlation stability",
+          "status": "unknown"
+        }
+      ],
+      "positive_ccc": [],
+      "negative_ccc": [],
+      "qualification_residuals": [
+        "regime comparability",
+        "funding",
+        "correlation stability"
+      ],
+      "disposition": "DEFER",
+      "inherited_components": [],
+      "execution_authorized": false
+    },
+    {
+      "qualification_id": "Q-004",
+      "method_id": "FIMER-004",
+      "method_version": "0.1.0",
+      "hard_prerequisites": [
+        {
+          "condition": "data quality",
+          "status": "unknown"
+        },
+        {
+          "condition": "costs",
+          "status": "unknown"
+        },
+        {
+          "condition": "capacity",
+          "status": "unknown"
+        },
+        {
+          "condition": "chronological validation",
+          "status": "unknown"
+        }
+      ],
+      "positive_ccc": [],
+      "negative_ccc": [],
+      "qualification_residuals": [
+        "data quality",
+        "costs",
+        "capacity",
+        "chronological validation"
+      ],
+      "disposition": "DEFER",
+      "inherited_components": [],
+      "execution_authorized": false
+    },
+    {
+      "qualification_id": "Q-005",
+      "method_id": "FIMER-005",
+      "method_version": "0.1.0",
+      "hard_prerequisites": [
+        {
+          "condition": "mandate",
+          "status": "unknown"
+        },
+        {
+          "condition": "common exposures",
+          "status": "unknown"
+        },
+        {
+          "condition": "liquidity",
+          "status": "unknown"
+        }
+      ],
+      "positive_ccc": [],
+      "negative_ccc": [],
+      "qualification_residuals": [
+        "mandate",
+        "common exposures",
+        "liquidity"
+      ],
+      "disposition": "DEFER",
+      "inherited_components": [],
+      "execution_authorized": false
+    },
+    {
+      "qualification_id": "Q-DEMO-A",
+      "method_id": "FIMER-DEMO-001",
+      "method_version": "0.1.0",
+      "hard_prerequisites": [
+        {
+          "condition": "demo prerequisites",
+          "status": "verified-in-demo-only"
+        }
+      ],
+      "positive_ccc": [
+        "stipulated prerequisites"
+      ],
+      "negative_ccc": [
+        "horizon_incompatible",
+        "preservation_bound_exceeded"
+      ],
+      "qualification_residuals": [
+        "horizon_incompatible",
+        "preservation_bound_exceeded"
+      ],
+      "disposition": "REJECT",
+      "inherited_components": [],
+      "execution_authorized": false,
+      "note": "Conditional candidate only; no actual procedure inherited."
+    },
+    {
+      "qualification_id": "Q-DEMO-B",
+      "method_id": "FIMER-DEMO-002",
+      "method_version": "0.1.0",
+      "hard_prerequisites": [
+        {
+          "condition": "demo prerequisites",
+          "status": "verified-in-demo-only"
+        }
+      ],
+      "positive_ccc": [
+        "stipulated prerequisites"
+      ],
+      "negative_ccc": [],
+      "qualification_residuals": [],
+      "disposition": "CONDITIONAL",
+      "inherited_components": [],
+      "execution_authorized": false,
+      "note": "Conditional candidate only; no actual procedure inherited."
+    },
+    {
+      "qualification_id": "Q-DEMO-C",
+      "method_id": "FIMER-DEMO-003",
+      "method_version": "0.1.0",
+      "hard_prerequisites": [
+        {
+          "condition": "demo prerequisites",
+          "status": "verified-in-demo-only"
+        }
+      ],
+      "positive_ccc": [
+        "stipulated prerequisites"
+      ],
+      "negative_ccc": [
+        "preservation_bound_exceeded"
+      ],
+      "qualification_residuals": [
+        "preservation_bound_exceeded"
+      ],
+      "disposition": "REJECT",
+      "inherited_components": [],
+      "execution_authorized": false,
+      "note": "Conditional candidate only; no actual procedure inherited."
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EV-001",
+      "kind": "synthetic-demonstration",
+      "episode_id": "SYN-MKT-007",
+      "method_id": "FIMER-001",
+      "method_version": "0.1.0",
+      "source": "EX-007 sections 3–5",
+      "provenance_group": "EX007-SYNTHETIC",
+      "available_day": 3,
+      "study_design": "illustrative reference and residual calculation",
+      "sample_coverage": {
+        "episodes": 1
+      },
+      "direction": "inconclusive",
+      "supports": [
+        "representation demonstration"
+      ],
+      "does_not_support": [
+        "profitability",
+        "causal effectiveness",
+        "proprietary method reconstruction"
+      ],
+      "limitations": [
+        "assumed reference",
+        "no empirical outcomes"
+      ],
+      "independent_empirical_evidence": false
+    },
+    {
+      "evidence_id": "EV-002",
+      "kind": "synthetic-demonstration",
+      "episode_id": "SYN-MKT-007",
+      "method_id": "FIMER-002",
+      "method_version": "0.1.0",
+      "source": "EX-007 sections 3–5",
+      "provenance_group": "EX007-SYNTHETIC",
+      "available_day": 3,
+      "study_design": "illustrative reference and residual calculation",
+      "sample_coverage": {
+        "episodes": 1
+      },
+      "direction": "inconclusive",
+      "supports": [
+        "representation demonstration"
+      ],
+      "does_not_support": [
+        "profitability",
+        "causal effectiveness",
+        "proprietary method reconstruction"
+      ],
+      "limitations": [
+        "assumed reference",
+        "no empirical outcomes"
+      ],
+      "independent_empirical_evidence": false
+    },
+    {
+      "evidence_id": "EV-003",
+      "kind": "synthetic-demonstration",
+      "episode_id": "SYN-MKT-007",
+      "method_id": "FIMER-003",
+      "method_version": "0.1.0",
+      "source": "EX-007 sections 3–5",
+      "provenance_group": "EX007-SYNTHETIC",
+      "available_day": 3,
+      "study_design": "illustrative reference and residual calculation",
+      "sample_coverage": {
+        "episodes": 1
+      },
+      "direction": "inconclusive",
+      "supports": [
+        "representation demonstration"
+      ],
+      "does_not_support": [
+        "profitability",
+        "causal effectiveness",
+        "proprietary method reconstruction"
+      ],
+      "limitations": [
+        "assumed reference",
+        "no empirical outcomes"
+      ],
+      "independent_empirical_evidence": false
+    },
+    {
+      "evidence_id": "EV-004",
+      "kind": "synthetic-demonstration",
+      "episode_id": "SYN-MKT-007",
+      "method_id": "FIMER-004",
+      "method_version": "0.1.0",
+      "source": "EX-007 sections 3–5",
+      "provenance_group": "EX007-SYNTHETIC",
+      "available_day": 3,
+      "study_design": "illustrative reference and residual calculation",
+      "sample_coverage": {
+        "episodes": 1
+      },
+      "direction": "inconclusive",
+      "supports": [
+        "representation demonstration"
+      ],
+      "does_not_support": [
+        "profitability",
+        "causal effectiveness",
+        "proprietary method reconstruction"
+      ],
+      "limitations": [
+        "assumed reference",
+        "no empirical outcomes"
+      ],
+      "independent_empirical_evidence": false
+    },
+    {
+      "evidence_id": "EV-005",
+      "kind": "synthetic-demonstration",
+      "episode_id": "SYN-MKT-007",
+      "method_id": "FIMER-005",
+      "method_version": "0.1.0",
+      "source": "EX-007 sections 3–5",
+      "provenance_group": "EX007-SYNTHETIC",
+      "available_day": 3,
+      "study_design": "illustrative reference and residual calculation",
+      "sample_coverage": {
+        "episodes": 1
+      },
+      "direction": "inconclusive",
+      "supports": [
+        "representation demonstration"
+      ],
+      "does_not_support": [
+        "profitability",
+        "causal effectiveness",
+        "proprietary method reconstruction"
+      ],
+      "limitations": [
+        "assumed reference",
+        "no empirical outcomes"
+      ],
+      "independent_empirical_evidence": false
+    },
+    {
+      "evidence_id": "EV-DEMO-A",
+      "kind": "synthetic-demonstration",
+      "episode_id": "SYN-QUAL-021",
+      "method_id": "FIMER-DEMO-001",
+      "method_version": "0.1.0",
+      "source": "CORI-021 sections 10–11",
+      "provenance_group": "CORI021-SYNTHETIC",
+      "available_day": 0,
+      "study_design": "stipulated loss estimates and hard-gate comparison",
+      "sample_coverage": {
+        "episodes": 1
+      },
+      "direction": "unfavorable",
+      "supports": [
+        "illustrative qualification decision only"
+      ],
+      "does_not_support": [
+        "real financial performance",
+        "causal effect"
+      ],
+      "limitations": [
+        "no realized outcomes",
+        "intervals not calibrated"
+      ],
+      "independent_empirical_evidence": false,
+      "outcome": {
+        "baseline_loss": 100,
+        "estimated_method_loss": 70,
+        "plausible_method_loss_interval": [
+          45,
+          125
+        ],
+        "units": "synthetic cost units",
+        "realized_loss": null
+      }
+    },
+    {
+      "evidence_id": "EV-DEMO-B",
+      "kind": "synthetic-demonstration",
+      "episode_id": "SYN-QUAL-021",
+      "method_id": "FIMER-DEMO-002",
+      "method_version": "0.1.0",
+      "source": "CORI-021 sections 10–11",
+      "provenance_group": "CORI021-SYNTHETIC",
+      "available_day": 0,
+      "study_design": "stipulated loss estimates and hard-gate comparison",
+      "sample_coverage": {
+        "episodes": 1
+      },
+      "direction": "favorable",
+      "supports": [
+        "illustrative qualification decision only"
+      ],
+      "does_not_support": [
+        "real financial performance",
+        "causal effect"
+      ],
+      "limitations": [
+        "no realized outcomes",
+        "intervals not calibrated"
+      ],
+      "independent_empirical_evidence": false,
+      "outcome": {
+        "baseline_loss": 100,
+        "estimated_method_loss": 82,
+        "plausible_method_loss_interval": [
+          75,
+          96
+        ],
+        "units": "synthetic cost units",
+        "realized_loss": null
+      }
+    },
+    {
+      "evidence_id": "EV-DEMO-C",
+      "kind": "synthetic-demonstration",
+      "episode_id": "SYN-QUAL-021",
+      "method_id": "FIMER-DEMO-003",
+      "method_version": "0.1.0",
+      "source": "CORI-021 sections 10–11",
+      "provenance_group": "CORI021-SYNTHETIC",
+      "available_day": 0,
+      "study_design": "stipulated loss estimates and hard-gate comparison",
+      "sample_coverage": {
+        "episodes": 1
+      },
+      "direction": "unfavorable",
+      "supports": [
+        "illustrative qualification decision only"
+      ],
+      "does_not_support": [
+        "real financial performance",
+        "causal effect"
+      ],
+      "limitations": [
+        "no realized outcomes",
+        "intervals not calibrated"
+      ],
+      "independent_empirical_evidence": false,
+      "outcome": {
+        "baseline_loss": 100,
+        "estimated_method_loss": 78,
+        "plausible_method_loss_interval": [
+          60,
+          120
+        ],
+        "units": "synthetic cost units",
+        "realized_loss": null
+      }
+    }
+  ],
+  "advantage_claims": [
+    {
+      "claim_id": "ADV-DEMO-A",
+      "method_id": "FIMER-DEMO-001",
+      "method_version": "0.1.0",
+      "episode_id": "SYN-QUAL-021",
+      "qualification_id": "Q-DEMO-A",
+      "evidence_ids": [
+        "EV-DEMO-A"
+      ],
+      "baseline": "no-change",
+      "point_advantage": 30,
+      "advantage_interval": null,
+      "units": "synthetic cost units",
+      "status": "illustrative; not empirical",
+      "limitations": [
+        "joint uncertainty model absent",
+        "qualification precedes ranking"
+      ]
+    },
+    {
+      "claim_id": "ADV-DEMO-B",
+      "method_id": "FIMER-DEMO-002",
+      "method_version": "0.1.0",
+      "episode_id": "SYN-QUAL-021",
+      "qualification_id": "Q-DEMO-B",
+      "evidence_ids": [
+        "EV-DEMO-B"
+      ],
+      "baseline": "no-change",
+      "point_advantage": 18,
+      "advantage_interval": null,
+      "units": "synthetic cost units",
+      "status": "illustrative; not empirical",
+      "limitations": [
+        "joint uncertainty model absent",
+        "qualification precedes ranking"
+      ]
+    },
+    {
+      "claim_id": "ADV-DEMO-C",
+      "method_id": "FIMER-DEMO-003",
+      "method_version": "0.1.0",
+      "episode_id": "SYN-QUAL-021",
+      "qualification_id": "Q-DEMO-C",
+      "evidence_ids": [
+        "EV-DEMO-C"
+      ],
+      "baseline": "no-change",
+      "point_advantage": 22,
+      "advantage_interval": null,
+      "units": "synthetic cost units",
+      "status": "illustrative; not empirical",
+      "limitations": [
+        "joint uncertainty model absent",
+        "qualification precedes ranking"
+      ]
+    }
+  ],
+  "open_residuals": [
+    {
+      "id": "OR-001",
+      "priority": "P0",
+      "question": "Formal interoperable schema and versioned qualification contracts"
+    },
+    {
+      "id": "OR-002",
+      "priority": "P0",
+      "question": "As-of-time historical data and provenance validation"
+    },
+    {
+      "id": "OR-003",
+      "priority": "P0",
+      "question": "Negative evidence and survivorship coverage"
+    },
+    {
+      "id": "OR-004",
+      "priority": "P0",
+      "question": "Paired uncertainty and local comparison calibration"
+    },
+    {
+      "id": "OR-005",
+      "priority": "P1",
+      "question": "Differential indexing and boundary compensation"
+    },
+    {
+      "id": "OR-006",
+      "priority": "P1",
+      "question": "Independent BU verification and caller-side mapping"
+    },
+    {
+      "id": "OR-007",
+      "priority": "P1",
+      "question": "Residual-driven child method generation and rollback"
+    }
+  ]
+}
