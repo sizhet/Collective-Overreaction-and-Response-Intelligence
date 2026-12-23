@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: >-
+  If you use, discuss, extend, or build upon this research, please cite
+  this repository and the specific version of the research assets used.
+title: "Collective Overreaction and Response Intelligence (CORI): From Collective Inertia and Subject Preservation to Differential Archiving, Growing Response Methods, and Multi-Perspective Intelligence Ecology"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: 0.1.0
+abstract: >-
+  Collective Overreaction and Response Intelligence (CORI), DBM-SI No. 119,
+  proposes a Structural Intelligence research framework for understanding,
+  representing, and responding to collective overreaction and inertia.
+  It explores mechanism-incomplete comparative intelligence, dynamic
+  reference response channels, signed residuals, VIP event sequences,
+  anchor-relative encoding, multi-perspective differential archiving,
+  and progressive localization. Subject-Preservation Intelligence (SPI)
+  and Actionable Harmful Inertia Localization (AHIL) distinguish collective
+  behavior from subject-specific harm and actionability. Object-Link-Subject
+  response methods, Two-Ways CCC, conditional inheritance, and independent
+  outcome verification support growing response method intelligence.
+  Generalized Event-Residual Method Learning (GERML) proposes a reusable
+  structural algorithm skeleton with domain-specific plugins. Financial
+  intelligence perspectives and Brain Unit Societies provide research
+  settings for heterogeneous method intelligence and collective learning.
+  The framework distinguishes Minimal Threshold Evolution (MTE) from
+  Method Evolution and Transfer (MET), and method qualification from
+  execution authorization. Version 0.1.0 is theory-first and
+  specification-oriented, with illustrative synthetic experiments and
+  open experimental validation; empirical comparative advantages remain
+  to be established.
+keywords:
+  - Structural Intelligence
+  - Collective Overreaction
+  - Collective Inertia
+  - Mechanism-Incomplete Comparative Intelligence
+  - Reference Response Channels
+  - Event-Residual Encoding
+  - Differential Trees
+  - Subject-Preservation Intelligence
+  - Actionable Harmful Inertia Localization
+  - Object-Link-Subject Intervention
+  - Two-Ways CCC
+  - Conditional Method Inheritance
+  - Generalized Event-Residual Method Learning
+  - Growing Actionability
+  - Minimal Threshold Evolution
+  - Method Evolution and Transfer
+  - Financial Intelligence
+  - Brain Unit Society
+  - Collective Method Learning
+# Add repository-code, doi, date-released, and license after confirmation.
