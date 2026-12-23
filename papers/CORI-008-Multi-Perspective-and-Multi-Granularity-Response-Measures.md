@@ -86,7 +86,7 @@ $$
 For observation y(t), the signed outside-channel residual is
 
 $$
-r_{p,g}(t)=y(t)-\operatorname{clip}(y(t),L_{p,g}(t),U_{p,g}(t)).
+r_{p,g}(t)=y(t)-\mathrm{clip}(y(t),L_{p,g}(t),U_{p,g}(t)).
 $$
 
 A positive residual lies above the channel; a negative residual lies below it. Zero means the observation lies within this particular channel, not that the response is universally rational or harmless.
