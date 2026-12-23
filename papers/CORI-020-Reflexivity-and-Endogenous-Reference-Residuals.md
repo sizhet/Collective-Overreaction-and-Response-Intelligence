@@ -299,4 +299,4 @@ The proposed Endogenous Reference Residual makes this possibility an explicit re
 - [EXT-001 — Endogenous Reference Channels and Reflexive Evolution](../extensions/EXT-001-Endogenous-Reference-Channels-and-Reflexive-Evolution.md)
 - [Research validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-The links refer to the planned CORI repository layout; their targets are not verified in this standalone file. Related-work orientation: George Soros, *Fallibility, Reflexivity, and the Human Uncertainty Principle* (2014); causal inference, dynamic systems, and adaptive control are relevant comparison areas. This paper does not claim a comprehensive literature review or verified novelty.
+The links refer to the CORI repository layout; their targets are not verified in this standalone file. Related-work orientation: George Soros, *Fallibility, Reflexivity, and the Human Uncertainty Principle* (2014); causal inference, dynamic systems, and adaptive control are relevant comparison areas. This paper does not claim a comprehensive literature review or verified novelty.

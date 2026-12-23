@@ -316,4 +316,3 @@ Previous: [SPEC-002 — Reference Channel and Residual Encoding](SPEC-002-Refere
 Next: [SPEC-004 — Subject Inertia and Harm Profile](SPEC-004-Subject-Inertia-and-Harm-Profile.md).  
 Related: [SPEC-005 — Differential Archive and Localization Interface](SPEC-005-Differential-Archive-and-Localization-Interface.md), [CORI-014](../papers/CORI-014-Two-Phase-Localization-and-Mountain-Echo.md), [CORI-016](../papers/CORI-016-Generalized-Event-Residual-Method-Learning.md).
 
-Planned repository links may remain unresolved until the corresponding assets are generated.

@@ -344,6 +344,6 @@ The long-term objective is not merely a richer description of collective behavio
 - [SISL](https://github.com/sizhet/Secondary-Intelligence-Structure-Library)
 - [BUSI](https://github.com/sizhet/Brain-Unit-Society-Intelligence)
 
-**Figure connections:** [Fig-005 — Reference Response Channels and Residuals](../figures/Fig-005-Reference-Response-Channels-and-Residuals.png); [Fig-006 — Event Sequence and Anchor Relative Encoding](../figures/Fig-006-Event-Sequence-and-Anchor-Relative-Encoding.png); [Fig-013 — Five Financial Intelligence Perspectives](../figures/Fig-013-Five-Financial-Intelligence-Perspectives.png). Planned repository assets may not yet exist during initial generation.
+**Figure connections:** [Fig-005 — Reference Response Channels and Residuals](../figures/Fig-005-Reference-Response-Channels-and-Residuals.png); [Fig-006 — Event Sequence and Anchor Relative Encoding](../figures/Fig-006-Event-Sequence-and-Anchor-Relative-Encoding.png); [Fig-013 — Five Financial Intelligence Perspectives](../figures/Fig-013-Five-Financial-Intelligence-Perspectives.png).
 
 **Terminology note:** MTE means Minimal Threshold Evolution; MET means Method Evolution and Transfer. The two concepts are distinct.

@@ -279,4 +279,4 @@ The next research step is to develop Two-Ways CCC and conditional method inherit
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-Related research relays: MES-SI, DSMEI, BUSI, SISL, MCPMA-2027, NCII, FIU, MET, and GERML. Relative links target the planned CORI repository layout and may require later release-time verification.
+Related research relays: MES-SI, DSMEI, BUSI, SISL, MCPMA-2027, NCII, FIU, MET, and GERML. Relative links target the CORI repository layout and may require later release-time verification.

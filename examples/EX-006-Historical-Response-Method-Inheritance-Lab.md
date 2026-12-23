@@ -305,7 +305,7 @@ This lab demonstrates logical separation and reproducible arithmetic. It does no
 
 The next research step is to learn which qualification predicates transfer across domains through GERML, and which must remain domain-specific plugins. A financial method, a supply-chain method, and a governance method may share an inheritance skeleton without sharing their evidence requirements or authorization rules.
 
-Related CORI assets (planned repository-relative links):
+Related CORI assets:
 
 - [CORI-015 — Two-Ways CCC and Conditional Method Inheritance](../papers/CORI-015-Two-Ways-CCC-and-Conditional-Method-Inheritance.md)
 - [CORI-016 — Generalized Event-Residual Method Learning](../papers/CORI-016-Generalized-Event-Residual-Method-Learning.md)

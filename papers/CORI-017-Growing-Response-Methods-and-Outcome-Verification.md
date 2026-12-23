@@ -329,4 +329,4 @@ This closes the core CORI engineering loop and prepares the next research part: 
 - Demonstration: [EX-010](../examples/EX-010-End-to-End-Growing-Response-Intelligence.md)
 - Research: [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Open residuals](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-*Related repository files and figure paths follow the planned CORI v0.1.0 structure; their availability should be checked at release.*
+*Related repository files and figure paths follow the CORI v0.1.0 structure; their availability should be checked at release.*

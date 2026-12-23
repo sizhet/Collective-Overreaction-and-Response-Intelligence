@@ -337,4 +337,4 @@ The central research opportunity is to transform response from a collection of i
 - Engineering: [SPEC-006](../specs/SPEC-006-Response-Method-and-Inheritance-Contract.md), [SPEC-007](../specs/SPEC-007-Intervention-and-Outcome-Verification.md), [EX-004](../examples/EX-004-Object-Link-and-Subject-Response-Lab.md)
 - Research: [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md), [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-Repository links refer to the planned v0.1.0 structure; companion assets may not yet exist.
+Repository links refer to the v0.1.0 structure; companion assets may not yet exist.

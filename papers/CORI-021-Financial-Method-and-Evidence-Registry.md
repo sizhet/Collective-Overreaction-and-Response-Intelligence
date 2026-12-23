@@ -301,6 +301,6 @@ The proposal connects CORI's event-residual representation, differential archivi
 
 - Previous: [CORI-020 — Reflexivity and Endogenous Reference Residuals](CORI-020-Reflexivity-and-Endogenous-Reference-Residuals.md)
 - Next: [CORI-022 — MTE Selection and Growing Method Ecology](CORI-022-MTE-Selection-and-Growing-Method-Ecology.md)
-- Figure: [Fig-013 — Five Financial Intelligence Perspectives](../figures/Fig-013-Five-Financial-Intelligence-Perspectives.png) (planned)
-- Registry: [Financial Method and Evidence Registry](../registry/FINANCIAL-METHOD-AND-EVIDENCE-REGISTRY.json) (planned)
-- Research: [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md) and [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md) (planned)
+- Figure: [Fig-013 — Five Financial Intelligence Perspectives](../figures/Fig-013-Five-Financial-Intelligence-Perspectives.png) 
+- Registry: [Financial Method and Evidence Registry](../registry/FINANCIAL-METHOD-AND-EVIDENCE-REGISTRY.json) 
+- Research: [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md) and [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md) 

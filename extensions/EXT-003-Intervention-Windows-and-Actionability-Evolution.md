@@ -247,4 +247,4 @@ The proposed contribution is a temporal extension of actionable harmful inertia 
 - [Fig-009 — Actionable Harmful Inertia Localization](../figures/Fig-009-Actionable-Harmful-Inertia-Localization.png)
 - Next: [EXT-004 — Method Competition, Cooperation and Proliferation](EXT-004-Method-Competition-Cooperation-and-Proliferation.md)
 
-Relative links follow the planned repository layout and require release-time verification.
+Relative links follow the repository layout and require release-time verification.

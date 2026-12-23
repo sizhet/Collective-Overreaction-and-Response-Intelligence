@@ -13,7 +13,7 @@ Financial intelligence is distributed across heterogeneous perspectives, time ho
 
 ![Financial Brain Unit Society](../figures/Fig-015-Financial-Brain-Unit-Society.png)
 
-*Figure 15. Proposed organization of autonomous financial intelligence units and their collective learning interfaces. The figure is a planned repository asset.*
+*Figure 15. Proposed organization of autonomous financial intelligence units and their collective learning interfaces.*
 
 ## 1. A simple story: five observers, one disturbance
 
@@ -212,7 +212,7 @@ learning:
   open_residuals: [feedback_identification, authority_for_D]
 ```
 
-The record separates cooperation from execution and evidence from outcome. A real implementation must populate dependency identifiers and explicitly distinguish unassessed mappings from confirmed absence of differences. See the planned [multi-BU protocol](../specs/SPEC-008-Multi-BU-Response-and-Learning-Protocol.md).
+The record separates cooperation from execution and evidence from outcome. A real implementation must populate dependency identifiers and explicitly distinguish unassessed mappings from confirmed absence of differences. See [multi-BU protocol](../specs/SPEC-008-Multi-BU-Response-and-Learning-Protocol.md).
 
 ## 13. End-to-end algorithm skeleton
 
@@ -289,7 +289,7 @@ This is a research proposition, not a demonstrated financial performance claim. 
 
 - Previous: [CORI-022 — MTE Selection and Growing Method Ecology](CORI-022-MTE-Selection-and-Growing-Method-Ecology.md)
 - Next: [CORI-024 — Comparative Advantages, Open Residuals, and Research Relay](CORI-024-Comparative-Advantages-Open-Residuals-and-Research-Relay.md)
-- Planned example: [EX-009 — Financial Brain Unit Society Lab](../examples/EX-009-Financial-Brain-Unit-Society-Lab.md)
-- Planned extension: [EXT-005 — Collective Inertia in Brain Unit Societies](../extensions/EXT-005-Collective-Inertia-in-Brain-Unit-Societies.md)
-- Planned registry: [Financial Method and Evidence Registry](../registry/FINANCIAL-METHOD-AND-EVIDENCE-REGISTRY.json)
-- Planned research roadmap: [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
+- Example: [EX-009 — Financial Brain Unit Society Lab](../examples/EX-009-Financial-Brain-Unit-Society-Lab.md)
+- Extension: [EXT-005 — Collective Inertia in Brain Unit Societies](../extensions/EXT-005-Collective-Inertia-in-Brain-Unit-Societies.md)
+- Registry: [Financial Method and Evidence Registry](../registry/FINANCIAL-METHOD-AND-EVIDENCE-REGISTRY.json)
+- Research roadmap: [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)

@@ -268,4 +268,3 @@ Related specifications: [SPEC-001](SPEC-001-Collective-Response-Episode.md) · [
 
 Related research: [CORI-008](../papers/CORI-008-Multi-Perspective-and-Multi-Granularity-Response-Measures.md) · [CORI-016](../papers/CORI-016-Generalized-Event-Residual-Method-Learning.md) · [EXT-001](../extensions/EXT-001-Endogenous-Reference-Channels-and-Reflexive-Evolution.md) · [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md).
 
-Some linked assets are planned repository components and may not yet exist at the time of drafting.

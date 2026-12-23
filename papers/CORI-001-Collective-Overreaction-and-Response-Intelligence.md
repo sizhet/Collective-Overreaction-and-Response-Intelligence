@@ -333,4 +333,4 @@ The following works provide starting points for related-work comparison, not emp
 - [Open residuals and relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 - Next paper: [CORI-002 — Mechanisms of Collective Overreaction](CORI-002-Mechanisms-of-Collective-Overreaction.md)
 
-*Navigation and figure references follow the planned v0.1.0 repository structure; companion assets are to be generated during repository construction.*
+*Navigation and figure references follow the v0.1.0 repository structure; companion assets are to be generated during repository construction.*

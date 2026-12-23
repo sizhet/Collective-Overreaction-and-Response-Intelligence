@@ -255,7 +255,7 @@ The higher objective is not to manufacture a sixth universal money machine. It i
 
 **Shared episode identity does not require shared intelligence representation. Local comparative advantage does not imply universal superiority. Collective learning does not require uniform agreement.**
 
-Related research and planned repository links:
+Related research and repository links:
 
 - [CORI-018 — Five Financial Intelligence Machines](../papers/CORI-018-Five-Financial-Intelligence-Machines.md)
 - [CORI-019 — Perspective-Specific Comparative Advantages](../papers/CORI-019-Perspective-Specific-Comparative-Advantages.md)

@@ -240,7 +240,7 @@ A subject BU owns its preservation requirements and delegated authority. A mecha
 
 DSMEI-style Digital Handshaking exchanges schema, units, capabilities, evidence availability and permitted operations. Caller-Side Perspective Mapping must preserve semantic differences and report mapping uncertainty. Pairwise alignment and Unaligned AND allow independent constraints to remain independent. Shared evidence IDs prevent multiple echoes of the same observation from being counted as independent confirmation.
 
-Cross-BU verification should record conflicts of interest and permit independent challenge. A consensus score cannot override a subject's hard constraint or authorization boundary. See [SPEC-008](SPEC-008-Multi-BU-Response-and-Learning-Protocol.md) (planned).
+Cross-BU verification should record conflicts of interest and permit independent challenge. A consensus score cannot override a subject's hard constraint or authorization boundary. See [SPEC-008](SPEC-008-Multi-BU-Response-and-Learning-Protocol.md).
 
 ## 15. MVP acceptance criteria
 
@@ -288,6 +288,6 @@ The intervention contract connects subject-centered response intelligence to acc
 
 Related research: [CORI-010](../papers/CORI-010-Subject-Preservation-and-Evolutionary-Freedom.md), [CORI-012](../papers/CORI-012-Object-Link-and-Subject-Intervention.md), [CORI-017](../papers/CORI-017-Growing-Response-Methods-and-Outcome-Verification.md), [CORI-020](../papers/CORI-020-Reflexivity-and-Endogenous-Reference-Residuals.md), [CORI-023](../papers/CORI-023-From-Financial-Intelligence-to-Brain-Unit-Society.md).
 
-Planned figures: [Fig-010 — Object, Link and Subject Intervention](../figures/Fig-010-Object-Link-and-Subject-Intervention.png), [Fig-012 — Growing Response Method Learning](../figures/Fig-012-Growing-Response-Method-Learning.png).
+Figures: [Fig-010 — Object, Link and Subject Intervention](../figures/Fig-010-Object-Link-and-Subject-Intervention.png), [Fig-012 — Growing Response Method Learning](../figures/Fig-012-Growing-Response-Method-Learning.png).
 
-Planned validation assets: [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Open residuals](../research/OPEN-RESIDUALS-AND-RELAY.md), [EX-010](../examples/EX-010-End-to-End-Growing-Response-Intelligence.md).
+Validation assets: [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Open residuals](../research/OPEN-RESIDUALS-AND-RELAY.md), [EX-010](../examples/EX-010-End-to-End-Growing-Response-Intelligence.md).

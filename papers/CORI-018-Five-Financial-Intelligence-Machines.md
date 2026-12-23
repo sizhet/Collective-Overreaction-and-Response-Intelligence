@@ -278,4 +278,3 @@ These references orient the proposed abstractions; they do not validate the CORI
 - [Financial Method and Evidence Registry](../registry/FINANCIAL-METHOD-AND-EVIDENCE-REGISTRY.json)
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-*Forward references are planned repository assets and may not yet exist in the current working tree.*

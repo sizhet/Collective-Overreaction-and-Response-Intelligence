@@ -245,7 +245,7 @@ A workshop does not need to defeat collective inertia to preserve itself. It can
 
 **Preserve the subject, respect external inertia, and grow the qualified space of possible responses.**
 
-Related planned repository assets:
+Related repository assets:
 
 - [CORI-010 — Subject Preservation](../papers/CORI-010-Subject-Preservation-and-Evolutionary-Freedom.md)
 - [CORI-012 — Object–Link–Subject Intervention](../papers/CORI-012-Object-Link-and-Subject-Intervention.md)

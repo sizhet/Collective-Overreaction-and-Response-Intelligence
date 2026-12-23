@@ -297,4 +297,4 @@ The objective is not to build a universal winner among financial intelligence ma
 - Registry: [Financial Method and Evidence Registry](../registry/FINANCIAL-METHOD-AND-EVIDENCE-REGISTRY.json)
 - Relay: [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-Repository links refer to the planned v0.1.0 structure; their targets may not yet exist during authoring.
+Repository links refer to the v0.1.0 structure; their targets may not yet exist during authoring.

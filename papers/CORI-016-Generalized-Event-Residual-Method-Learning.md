@@ -353,4 +353,4 @@ The most valuable outcome may not be a single universal algorithm. It may be an 
 - Research: [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - Relay: [Research Relay](../relay/README.md)
 
-*Repository links anticipate the planned v0.1.0 structure; companion files and figures may still be under preparation.*
+*Repository links anticipate the v0.1.0 structure; companion files and figures may still be under preparation.*

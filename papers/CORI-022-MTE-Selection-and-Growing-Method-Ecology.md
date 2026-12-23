@@ -177,7 +177,7 @@ validation_status: illustrative-only
 
 A production registry should separate immutable evidence snapshots from mutable interpretations and versioned method contracts. Rejection reasons should remain searchable. A later successful version must not erase the failure record of its predecessor.
 
-See the planned [registry asset](../registry/FINANCIAL-METHOD-AND-EVIDENCE-REGISTRY.json) and [inheritance contract](../specs/SPEC-006-Response-Method-and-Inheritance-Contract.md).
+See [registry asset](../registry/FINANCIAL-METHOD-AND-EVIDENCE-REGISTRY.json) and [inheritance contract](../specs/SPEC-006-Response-Method-and-Inheritance-Contract.md).
 
 ## 12. From individual methods to a growing ecology
 
@@ -261,8 +261,8 @@ The next research challenge is to turn such an ecology into collective intellige
 - Previous: [CORI-021 — Financial Method and Evidence Registry](CORI-021-Financial-Method-and-Evidence-Registry.md)
 - Next: [CORI-023 — From Financial Intelligence to Brain Unit Society](CORI-023-From-Financial-Intelligence-to-Brain-Unit-Society.md)
 - Related extension: [Method Competition, Cooperation, and Proliferation](../extensions/EXT-004-Method-Competition-Cooperation-and-Proliferation.md)
-- Planned architecture illustration: [Fig-015 — Financial Brain Unit Society](../figures/Fig-015-Financial-Brain-Unit-Society.png)
+- Architecture illustration: [Fig-015 — Financial Brain Unit Society](../figures/Fig-015-Financial-Brain-Unit-Society.png)
 - [Research compass](../RESEARCH-COMPASS.md)
 - [Open residuals and relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-*Relative links refer to the planned CORI v0.1.0 repository layout. This paper is a research proposal, not investment advice or a claim of validated performance.*
+*Relative links refer to the CORI v0.1.0 repository layout. This paper is a research proposal, not investment advice or a claim of validated performance.*

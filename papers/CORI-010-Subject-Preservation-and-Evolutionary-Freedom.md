@@ -311,7 +311,7 @@ These questions are intended as independent research entry points. They need not
 - [BUSI](https://github.com/sizhet/Brain-Unit-Society-Intelligence): growing cooperation and organizational intelligence.
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md): staged evaluation of proposed structures.
 
-Repository-relative links refer to the planned v0.1.0 asset structure and may remain unresolved until companion files are generated.
+Repository-relative links refer to the v0.1.0 asset structure and may remain unresolved until companion files are generated.
 
 ## 17. Conclusion
 

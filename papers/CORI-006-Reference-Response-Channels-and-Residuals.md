@@ -348,4 +348,4 @@ The larger opportunity is not merely to compute departures more accurately. It i
 Related established research families for future comparison include statistical prediction intervals, quantile regression, statistical process control, event studies, change-point detection, robust control, and case-based reasoning. A systematic literature comparison is reserved for the repository's related-work research asset; this paper does not claim novelty over all of those families.
 
 ---
-*CORI v0.1.0 — Open research proposal. All numerical data in this paper are synthetic. Relative links to planned repository assets become active when those assets are generated.*
+*CORI v0.1.0 — Open research proposal. All numerical data in this paper are synthetic. Relative links to repository assets become active when those assets are generated.*

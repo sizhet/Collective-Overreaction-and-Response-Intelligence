@@ -342,4 +342,4 @@ Validation should compare against simple exposure screening, static risk thresho
 
 The specification preserves the distinction between understanding a collective process and learning how to respond to its consequences. Its purpose is not to maximize intervention, but to improve the subject's ability to recognize relevant harm, qualify feasible responses, preserve essential functions, and grow future options.
 
-All interfaces are proposed for v0.1.0. Figure and downstream document links follow the planned repository structure.
+All interfaces are proposed for v0.1.0. 

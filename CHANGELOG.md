@@ -67,9 +67,9 @@ This file records research, specification, documentation, and validation changes
 
 ### Added — Research and engineering assets
 
-The planned first-release inventory contains 93 files, including 16 figures and 77 non-image assets. This is a target inventory, not a verified count of published files.
+The first-release inventory contains 93 files, including 16 figures and 77 non-image assets. This is a target inventory, not a verified count of published files.
 
-| Asset family | Planned count | Responsibility |
+| Asset family | Count | Responsibility |
 |---|---:|---|
 | Papers | 24 | Research foundations and structural algorithms |
 | Specifications | 8 | Proposed engineering contracts |
@@ -81,7 +81,7 @@ The planned first-release inventory contains 93 files, including 16 figures and 
 | Figures | 16 | Conceptual and engineering illustrations |
 | Root research documents | 8 | Entry points and research navigation |
 | Implementation, relay, and release assets | 9 | Engineering entry, relay, license, and publication metadata |
-| **Total** | **93** | **Planned release inventory** |
+| **Total** | **93** | **Release inventory** |
 
 - Ten research high-water marks (HWM-01–HWM-10), 24 research claims, ten testable hypotheses, and eight open research directions (RD-01–RD-08).
 - Eight proposed MVP stages (MVP 0–7), from synthetic event encoding to cross-domain transfer and collective method learning.

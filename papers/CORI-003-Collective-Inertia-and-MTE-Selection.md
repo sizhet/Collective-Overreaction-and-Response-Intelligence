@@ -323,4 +323,4 @@ The following established works provide background perspectives, not validation 
 
 ---
 
-*Terminology: MTE = Minimal Threshold Evolution; MET = Method Evolution and Transfer. Forward references follow the planned CORI v0.1.0 repository structure and become active as the corresponding assets are added.*
+*Terminology: MTE = Minimal Threshold Evolution; MET = Method Evolution and Transfer. Forward references follow the CORI v0.1.0 repository structure and become active as the corresponding assets are added.*

@@ -289,6 +289,6 @@ These directions are intended as independently testable Relay opportunities. A c
 - [CORI-016 — Generalized Event-Residual Method Learning](../papers/CORI-016-Generalized-Event-Residual-Method-Learning.md)
 - [EX-005 — Event Residual Differential Archive Lab](../examples/EX-005-Event-Residual-Differential-Archive-Lab.md)
 
-Relative links refer to the planned repository layout. The figure and subsequent specifications may not yet exist in a partial checkout.
+Relative links refer to the repository layout. The figure and subsequent specifications may not yet exist in a partial checkout.
 
 **Design principle:** Locate relevant historical intelligence economically, preserve the differences that matter, and qualify inherited methods independently of retrieval similarity.

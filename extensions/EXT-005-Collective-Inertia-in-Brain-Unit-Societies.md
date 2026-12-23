@@ -186,7 +186,7 @@ The record is an illustrative extension, not a normative schema. An implementati
 
 ## 13. Recursive method learning and governance
 
-Separate execution residual (planned versus actual cooperation), prediction residual (predicted versus observed outcome), comparative-effect residual (predicted versus estimated comparative benefit), and qualification residual (missing or invalid conditions). The same observation can inform several residuals; do not count it as independent evidence several times.
+Separate execution residual, prediction residual (predicted versus observed outcome), comparative-effect residual (predicted versus estimated comparative benefit), and qualification residual (missing or invalid conditions). The same observation can inform several residuals; do not count it as independent evidence several times.
 
 A failed alternative call may improve a mapping rather than invalidate a partner. A successful call may justify a reusable FIU, subject to its contract and failure boundaries. A new cooperation method can itself acquire harmful inertia through excessive reuse. Therefore review methods, mappings and governance rules with versioned evidence and bounded experimental budgets.
 

@@ -365,4 +365,4 @@ The research direction can be summarized as follows:
 - [Brain Unit Society Intelligence](https://github.com/sizhet/Brain-Unit-Society-Intelligence)
 - [Dual-System Mountain-Echo Intelligence](https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence)
 
-*Repository links identify related research programs, not independent empirical validation. Relative links to planned CORI assets become active when those assets are added to the repository.*
+*Repository links identify related research programs, not independent empirical validation. Relative links to CORI assets become active when those assets are added to the repository.*

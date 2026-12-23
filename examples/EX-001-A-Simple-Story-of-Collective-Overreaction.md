@@ -298,4 +298,4 @@ Continue with:
 - [CORI-001 — Collective Overreaction and Response Intelligence](../papers/CORI-001-Collective-Overreaction-and-Response-Intelligence.md)
 - [SPEC-001 — Collective Response Episode](../specs/SPEC-001-Collective-Response-Episode.md)
 
-Relative links refer to the planned CORI repository layout. This example is an educational research artifact, not operational procurement or investment advice.
+Relative links refer to the CORI repository layout. This example is an educational research artifact, not operational procurement or investment advice.

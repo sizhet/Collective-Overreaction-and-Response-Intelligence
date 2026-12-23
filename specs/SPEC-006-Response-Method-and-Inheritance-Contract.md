@@ -301,4 +301,4 @@ The response method is a growing intelligence object, not merely a callable func
 
 **Inherit the method together with its evidence, conditions and failure boundaries; authorize action separately; learn from the verified outcome.**
 
-Continue with [SPEC-007 — Intervention and Outcome Verification](SPEC-007-Intervention-and-Outcome-Verification.md) and [SPEC-008 — Multi-BU Response and Learning Protocol](SPEC-008-Multi-BU-Response-and-Learning-Protocol.md). See also [CORI-021](../papers/CORI-021-Financial-Method-and-Evidence-Registry.md) and [CORI-022](../papers/CORI-022-MTE-Selection-and-Growing-Method-Ecology.md). Relative links refer to the planned repository layout and may not resolve until assembly.
+Continue with [SPEC-007 — Intervention and Outcome Verification](SPEC-007-Intervention-and-Outcome-Verification.md) and [SPEC-008 — Multi-BU Response and Learning Protocol](SPEC-008-Multi-BU-Response-and-Learning-Protocol.md). See also [CORI-021](../papers/CORI-021-Financial-Method-and-Evidence-Registry.md) and [CORI-022](../papers/CORI-022-MTE-Selection-and-Growing-Method-Ecology.md). 

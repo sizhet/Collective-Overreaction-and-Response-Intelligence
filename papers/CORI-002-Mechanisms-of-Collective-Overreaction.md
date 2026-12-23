@@ -332,4 +332,4 @@ The long-term objective is to grow intelligence that can recognize collective mo
 
 ---
 
-*Terminology: MTE = Minimal Threshold Evolution; MET = Method Evolution and Transfer. These are distinct SI research concepts. Forward references follow the planned CORI v0.1.0 repository structure and become active as the corresponding assets are added.*
+*Terminology: MTE = Minimal Threshold Evolution; MET = Method Evolution and Transfer. These are distinct SI research concepts. Forward references follow the CORI v0.1.0 repository structure and become active as the corresponding assets are added.*

@@ -300,4 +300,4 @@ The longer-term research ambition is not merely to find today's actionable struc
 - Engineering: [SPEC-004 — Subject Inertia and Harm Profile](../specs/SPEC-004-Subject-Inertia-and-Harm-Profile.md), [SPEC-005 — Differential Archive and Localization Interface](../specs/SPEC-005-Differential-Archive-and-Localization-Interface.md), [SPEC-007 — Intervention and Outcome Verification](../specs/SPEC-007-Intervention-and-Outcome-Verification.md)
 - Research: [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md), [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-Repository links refer to the planned v0.1.0 structure; some targets may not yet exist during development.
+Repository links refer to the v0.1.0 structure; some targets may not yet exist during development.

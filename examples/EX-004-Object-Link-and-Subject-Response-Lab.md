@@ -263,4 +263,4 @@ The broader research hypothesis is that explicitly differentiating these respons
 
 Related specifications: [SPEC-004](../specs/SPEC-004-Subject-Inertia-and-Harm-Profile.md), [SPEC-005](../specs/SPEC-005-Differential-Archive-and-Localization-Interface.md), [SPEC-006](../specs/SPEC-006-Response-Method-and-Inheritance-Contract.md), [SPEC-007](../specs/SPEC-007-Intervention-and-Outcome-Verification.md). Next lab: [EX-005 — Event-Residual Differential Archive Lab](EX-005-Event-Residual-Differential-Archive-Lab.md).
 
-Figure and cross-document links follow the planned CORI repository layout and should be checked at release.
+Figure and cross-document links follow the CORI repository layout and should be checked at release.

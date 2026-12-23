@@ -258,7 +258,7 @@ def encode_events(events, anchor_id, cutoff, scale_x):
 
 This sketch assumes finite scalar values, one version per event identity, compatible units, a qualified positive scale or zero indicating unavailable normalization, and a single numerical stream. Production implementations must validate these assumptions, handle missingness, preserve provenance, and represent simultaneous events without treating tie order as causal. Event extraction itself is deliberately outside this function.
 
-A minimal archive contract should include episode identity, perspective, granularity, event extractor version, reference version, anchor candidates, encoded features, evidence pointers, and as-of-time cutoff. See the planned [VIP Event and Anchor Representation specification](../specs/SPEC-003-VIP-Event-and-Anchor-Representation.md).
+A minimal archive contract should include episode identity, perspective, granularity, event extractor version, reference version, anchor candidates, encoded features, evidence pointers, and as-of-time cutoff. See [VIP Event and Anchor Representation specification](../specs/SPEC-003-VIP-Event-and-Anchor-Representation.md).
 
 ## 14. Generalized Event-Residual Method Learning (GERML)
 
@@ -319,4 +319,4 @@ The aim is not a universal event vocabulary or a single optimal distance. It is 
 - [Secondary Intelligence Structure Library](https://github.com/sizhet/Secondary-Intelligence-Structure-Library) — secondary structure compensation.
 - [Method Evolution and Transfer](https://github.com/sizhet/Method-Evolution-and-Transfer) — separable method-learning responsibilities.
 
-Relative links to planned CORI assets become active as those assets are generated. The SI repository links identify conceptual dependencies, not independent empirical validation.
+Relative links to CORI assets become active as those assets are generated. The SI repository links identify conceptual dependencies, not independent empirical validation.

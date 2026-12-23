@@ -274,7 +274,7 @@ The central hypothesis is that qualified heterogeneity can improve collective le
 - [EX-009 — Financial Brain Unit Society Lab](../examples/EX-009-Financial-Brain-Unit-Society-Lab.md)
 - [EXT-005 — Collective Inertia in Brain Unit Societies](../extensions/EXT-005-Collective-Inertia-in-Brain-Unit-Societies.md)
 
-Links refer to the planned repository layout. Cross-repository BUSI, DSMEI, NCII, RIMTE-SI, and GERML interfaces remain subject to version alignment.
+Links refer to the repository layout. Cross-repository BUSI, DSMEI, NCII, RIMTE-SI, and GERML interfaces remain subject to version alignment.
 
 ## 17. Closing principle
 

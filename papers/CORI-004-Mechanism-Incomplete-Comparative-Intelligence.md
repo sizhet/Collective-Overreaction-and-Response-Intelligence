@@ -306,4 +306,4 @@ The essential distinction is between acting under acknowledged uncertainty and a
 - Research: [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md), [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 - Repository: [README](../README.md)
 
-*Forward references follow the planned CORI v0.1.0 repository structure and become active as companion assets are created.*
+*Forward references follow the CORI v0.1.0 repository structure and become active as companion assets are created.*

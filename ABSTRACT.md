@@ -84,5 +84,5 @@ CORI is intended to participate in a bidirectional research ecology with RIMTE-S
 
 ## Evidence and Release Boundary
 
-This abstract describes the proposed research architecture and planned v0.1.0 research assets. It does not report completed empirical benchmarks, validated financial performance, or deployed autonomous intervention systems. The DOI and cross-repository release bindings should be supplied only after they are established.
+This abstract describes the proposed research architecture and v0.1.0 research assets. It does not report completed empirical benchmarks, validated financial performance, or deployed autonomous intervention systems. The DOI and cross-repository release bindings should be supplied only after they are established.
 

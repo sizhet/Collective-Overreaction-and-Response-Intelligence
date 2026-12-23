@@ -11,7 +11,7 @@ Collective overreaction is often studied as a problem of behavioral explanation,
 
 ![CORI open research and relay ecology](../figures/Fig-016-CORI-Open-Research-and-Relay-Ecology.png)
 
-*Figure 1. Planned overview of the CORI research and relay ecology. The figure is a conceptual architecture, not an empirical result.*
+*Figure 1. Overview of the CORI research and relay ecology. The figure is a conceptual architecture, not an empirical result.*
 
 ## 1. A simple story: the factory that cannot stop the crowd
 

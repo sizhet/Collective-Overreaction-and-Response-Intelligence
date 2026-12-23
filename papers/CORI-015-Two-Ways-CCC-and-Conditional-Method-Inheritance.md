@@ -301,4 +301,3 @@ CORI thus moves from differential archiving and localization toward an open, ver
 - Engineering: [SPEC-006](../specs/SPEC-006-Response-Method-and-Inheritance-Contract.md), [EX-006](../examples/EX-006-Historical-Response-Method-Inheritance-Lab.md)
 - Research: [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md), [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-*Repository-relative links include planned assets that may not yet exist in the current release preparation stage.*

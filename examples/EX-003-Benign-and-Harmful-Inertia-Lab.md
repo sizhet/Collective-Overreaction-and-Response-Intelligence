@@ -262,6 +262,6 @@ A useful baseline is a policy that responds whenever object residual exceeds a f
 - [SPEC-007 — Intervention and Outcome Verification](../specs/SPEC-007-Intervention-and-Outcome-Verification.md)
 - Next lab: [EX-004 — Object, Link and Subject Response](EX-004-Object-Link-and-Subject-Response-Lab.md)
 
-The figures and forward links follow the planned repository layout. This lab does not establish causal efficacy, a universal inertia metric or an empirical distribution of benign and harmful inertia. Its contribution is a small executable demonstration of the separation of object inertia, subject harm and qualified response opportunity.
+The figures and forward links follow the repository layout. This lab does not establish causal efficacy, a universal inertia metric or an empirical distribution of benign and harmful inertia. Its contribution is a small executable demonstration of the separation of object inertia, subject harm and qualified response opportunity.
 
 **Recognize shared inertia, differentiate its subject-specific consequences, localize actionable harm, and grow the subject's freedom to respond.**

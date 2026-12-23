@@ -49,7 +49,7 @@ GERML proposes nine plugin responsibilities: Object Adapter, Event Extractor, An
 
 ## Research assets
 
-The planned v0.1.0 release inventory comprises 93 files, including 16 research figures. The following counts describe the intended release structure; they do not certify that every asset has passed final release review.
+The v0.1.0 release inventory comprises 93 files, including 16 research figures. The following counts describe the intended release structure; they do not certify that every asset has passed final release review.
 
 | Asset family | Count | Responsibility |
 |---|---:|---|

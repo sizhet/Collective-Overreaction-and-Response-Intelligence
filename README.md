@@ -166,9 +166,9 @@ Read [CORI-018](papers/CORI-018-Five-Financial-Intelligence-Machines.md), [CORI-
 
 ## 9. Repository map
 
-The planned v0.1.0 release contains 93 files, including 16 figures. This is the release inventory, not a claim that every planned asset has passed release review.
+The v0.1.0 release contains 93 files, including 16 figures. This is the release inventory, not a claim that every planned asset has passed release review.
 
-| Directory / asset family | Planned count | Responsibility |
+| Directory / asset family | Count | Responsibility |
 |---|---:|---|
 | papers/ | 24 | Research propositions and structural algorithms |
 | specs/ | 8 | Interfaces and qualification contracts |
@@ -180,7 +180,7 @@ The planned v0.1.0 release contains 93 files, including 16 figures. This is the 
 | figures/ | 16 | Research architecture illustrations |
 | Root navigation documents | 8 | Reader guidance and research compass |
 | Implementation, relay and release assets | 9 | Future implementation entry, contribution and publication metadata |
-| Total | 93 | Planned release scope |
+| Total | 93 | Release scope |
 
 
 <details>

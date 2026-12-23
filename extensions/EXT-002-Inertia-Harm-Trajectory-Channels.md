@@ -250,4 +250,4 @@ This extension proposes a bridge from static subject-centric differentiation to 
 - [Fig-009 — AHIL](../figures/Fig-009-Actionable-Harmful-Inertia-Localization.png)
 - [Fig-010 — Object–Link–Subject Intervention](../figures/Fig-010-Object-Link-and-Subject-Intervention.png)
 
-Relative links are planned repository paths and should be checked during release assembly.
+Relative links are repository paths and should be checked during release assembly.
