@@ -340,4 +340,11 @@ Release preparation must verify figure terminology, formulas, evidence labels, r
 
 ---
 
+## DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Preserve useful inertia. Localize subject-specific harm. Qualify the smallest useful response. Let independently verified residuals grow the next generation of intelligence.**
