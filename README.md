@@ -338,6 +338,14 @@ Suggested provisional citation: *Collective Overreaction and Response Intelligen
 
 Release preparation must verify figure terminology, formulas, evidence labels, relative paths, citation metadata and cross-repository version references. In particular, the overview illustration should be inserted only after correction. Synthetic examples are educational research assets, not investment advice or authorization for real-world interventions.
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+**Version:** v0.1.0 (conceptual research collection)  
+**License:** Apache-2.0
+
+**DOI:** TBD
+
 ---
 
 ## DBM-SI Series Navigation
