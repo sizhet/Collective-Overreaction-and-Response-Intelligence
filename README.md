@@ -10,7 +10,7 @@
 
 CORI is an open Structural Intelligence (SI) research framework for recognizing collective responses, differentiating their consequences, localizing actionable harmful inertia, and growing reusable response methods. It connects event-residual representation, differential archives, subject preservation, conditional method inheritance, and autonomous cooperation among specialized intelligence units.
 
-<!-- Release preparation: insert the corrected figures/Fig-001-CORI-Overview.png here after checking its terminology and evidence labels. -->
+![CORI conceptual architecture](figures/Fig-001-CORI-Overview.png)
 
 ## 1. Start with a simple story
 

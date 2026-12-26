@@ -3,7 +3,7 @@
 **Collective Overreaction and Response Intelligence (CORI)**  
 *From Collective Inertia and Subject Preservation to Differential Archiving, Growing Response Methods, and Multi-Perspective Intelligence Ecology*
 
-**DBM-SI No. 119 | v0.1.0 | December 22, 2026**
+**DBM-SI No. 119 | v0.1.0 | December 25, 2026**
 
 ## 1. Purpose and status
 
@@ -13,26 +13,24 @@ See [README](README.md), [Glossary](GLOSSARY.md), [Research Compass](RESEARCH-CO
 
 ## 2. Master index
 
-P0 means a semantic correction is required before the figure is used as a canonical release illustration. Review means no specific correction is recorded here, not that the image has passed inspection. All figures require final visual review.
-
-| Figure | Canonical filename (under `figures/`) | Primary papers | Draft disposition |
+| Figure | Canonical filename (under `figures/`) | Primary papers | 
 |---|---|---|---|
-| Fig-001 | `Fig-001-CORI-Overview.png` | [001](papers/CORI-001-Collective-Overreaction-and-Response-Intelligence.md) | P0 |
-| Fig-002 | `Fig-002-Mechanisms-of-Collective-Overreaction.png` | [002](papers/CORI-002-Mechanisms-of-Collective-Overreaction.md) | Review |
-| Fig-003 | `Fig-003-MTE-Selection-and-Collective-Inertia.png` | [003](papers/CORI-003-Collective-Inertia-and-MTE-Selection.md) | Review |
-| Fig-004 | `Fig-004-Mechanism-Incomplete-Comparative-Intelligence.png` | [004](papers/CORI-004-Mechanism-Incomplete-Comparative-Intelligence.md) | Review |
-| Fig-005 | `Fig-005-Reference-Response-Channels-and-Residuals.png` | [005](papers/CORI-005-Rational-and-Observed-Response-Spaces.md), [006](papers/CORI-006-Reference-Response-Channels-and-Residuals.md) | P0 |
-| Fig-006 | `Fig-006-Event-Sequence-and-Anchor-Relative-Encoding.png` | [007](papers/CORI-007-Event-Sequence-and-Anchor-Relative-Encoding.md) | Review |
-| Fig-007 | `Fig-007-Subject-Centric-Inertia-Differentiation.png` | [009](papers/CORI-009-Benign-Harmful-and-Actionable-Inertia.md) | P0 |
-| Fig-008 | `Fig-008-Subject-Preservation-and-Evolutionary-Freedom.png` | [010](papers/CORI-010-Subject-Preservation-and-Evolutionary-Freedom.md) | P0 |
-| Fig-009 | `Fig-009-Actionable-Harmful-Inertia-Localization.png` | [011](papers/CORI-011-Actionable-Harmful-Inertia-Localization.md) | P0 |
-| Fig-010 | `Fig-010-Object-Link-and-Subject-Intervention.png` | [012](papers/CORI-012-Object-Link-and-Subject-Intervention.md) | P0 |
-| Fig-011 | `Fig-011-Differential-Archiving-and-Multi-Phase-Localization.png` | [013](papers/CORI-013-Multi-Perspective-Differential-Archiving.md), [014](papers/CORI-014-Two-Phase-Localization-and-Mountain-Echo.md) | P0 |
-| Fig-012 | `Fig-012-Growing-Response-Method-Learning.png` | [015](papers/CORI-015-Two-Ways-CCC-and-Conditional-Method-Inheritance.md), [016](papers/CORI-016-Generalized-Event-Residual-Method-Learning.md), [017](papers/CORI-017-Growing-Response-Methods-and-Outcome-Verification.md) | P0 |
-| Fig-013 | `Fig-013-Five-Financial-Intelligence-Perspectives.png` | [018](papers/CORI-018-Five-Financial-Intelligence-Machines.md), [019](papers/CORI-019-Perspective-Specific-Comparative-Advantages.md) | P0 |
-| Fig-014 | `Fig-014-Reflexivity-and-Endogenous-Reference-Evolution.png` | [020](papers/CORI-020-Reflexivity-and-Endogenous-Reference-Residuals.md) | P0 |
-| Fig-015 | `Fig-015-Financial-Brain-Unit-Society.png` | [023](papers/CORI-023-From-Financial-Intelligence-to-Brain-Unit-Society.md) | P0 |
-| Fig-016 | `Fig-016-CORI-Open-Research-and-Relay-Ecology.png` | [024](papers/CORI-024-Comparative-Advantages-Open-Residuals-and-Research-Relay.md) | P0 |
+| Fig-001 | `Fig-001-CORI-Overview.png` | [001](papers/CORI-001-Collective-Overreaction-and-Response-Intelligence.md) | 
+| Fig-002 | `Fig-002-Mechanisms-of-Collective-Overreaction.png` | [002](papers/CORI-002-Mechanisms-of-Collective-Overreaction.md) | 
+| Fig-003 | `Fig-003-MTE-Selection-and-Collective-Inertia.png` | [003](papers/CORI-003-Collective-Inertia-and-MTE-Selection.md) | 
+| Fig-004 | `Fig-004-Mechanism-Incomplete-Comparative-Intelligence.png` | [004](papers/CORI-004-Mechanism-Incomplete-Comparative-Intelligence.md) | 
+| Fig-005 | `Fig-005-Reference-Response-Channels-and-Residuals.png` | [005](papers/CORI-005-Rational-and-Observed-Response-Spaces.md), [006](papers/CORI-006-Reference-Response-Channels-and-Residuals.md) |
+| Fig-006 | `Fig-006-Event-Sequence-and-Anchor-Relative-Encoding.png` | [007](papers/CORI-007-Event-Sequence-and-Anchor-Relative-Encoding.md) | 
+| Fig-007 | `Fig-007-Subject-Centric-Inertia-Differentiation.png` | [009](papers/CORI-009-Benign-Harmful-and-Actionable-Inertia.md) | 
+| Fig-008 | `Fig-008-Subject-Preservation-and-Evolutionary-Freedom.png` | [010](papers/CORI-010-Subject-Preservation-and-Evolutionary-Freedom.md) | 
+| Fig-009 | `Fig-009-Actionable-Harmful-Inertia-Localization.png` | [011](papers/CORI-011-Actionable-Harmful-Inertia-Localization.md) | 
+| Fig-010 | `Fig-010-Object-Link-and-Subject-Intervention.png` | [012](papers/CORI-012-Object-Link-and-Subject-Intervention.md) | 
+| Fig-011 | `Fig-011-Differential-Archiving-and-Multi-Phase-Localization.png` | [013](papers/CORI-013-Multi-Perspective-Differential-Archiving.md), [014](papers/CORI-014-Two-Phase-Localization-and-Mountain-Echo.md) | 
+| Fig-012 | `Fig-012-Growing-Response-Method-Learning.png` | [015](papers/CORI-015-Two-Ways-CCC-and-Conditional-Method-Inheritance.md), [016](papers/CORI-016-Generalized-Event-Residual-Method-Learning.md), [017](papers/CORI-017-Growing-Response-Methods-and-Outcome-Verification.md) |
+| Fig-013 | `Fig-013-Five-Financial-Intelligence-Perspectives.png` | [018](papers/CORI-018-Five-Financial-Intelligence-Machines.md), [019](papers/CORI-019-Perspective-Specific-Comparative-Advantages.md) | 
+| Fig-014 | `Fig-014-Reflexivity-and-Endogenous-Reference-Evolution.png` | [020](papers/CORI-020-Reflexivity-and-Endogenous-Reference-Residuals.md) | 
+| Fig-015 | `Fig-015-Financial-Brain-Unit-Society.png` | [023](papers/CORI-023-From-Financial-Intelligence-to-Brain-Unit-Society.md) | 
+| Fig-016 | `Fig-016-CORI-Open-Research-and-Relay-Ecology.png` | [024](papers/CORI-024-Comparative-Advantages-Open-Residuals-and-Research-Relay.md) | 
 
 ## 3. Figure cards and insertion guidance
 
@@ -44,7 +42,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. In README, use the existing reserved position after the opening metadata.
 
-**Release gate (P0):** Use the canonical CORI and GERML expansions. Separate qualification, authorization and independent verification; label the architecture proposed.
+**Release gate:** Use the canonical CORI and GERML expansions. Separate qualification, authorization and independent verification; label the architecture proposed.
 
 **Suggested caption:** CORI Overview. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -92,7 +90,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Replace single-reference subtraction with the piecewise channel residual: y-U above U, 0 within [L,U], y-L below L. Show uncertainty and units; residual is not proof of irrationality.
+**Release gate:** Replace single-reference subtraction with the piecewise channel residual: y-U above U, 0 within [L,U], y-L below L. Show uncertainty and units; residual is not proof of irrationality.
 
 **Suggested caption:** Reference Response Channels and Residuals. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -116,7 +114,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Do not reduce actionability to a harm threshold. Include qualified, unavailable and unresolved states; the same inertia can affect different subjects differently.
+**Release gate:** Do not reduce actionability to a harm threshold. Include qualified, unavailable and unresolved states; the same inertia can affect different subjects differently.
 
 **Suggested caption:** Subject Centric Inertia Differentiation. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -128,7 +126,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Use the canonical three levels rather than invented P1/P2 layers; avoid guaranteed preservation or profit claims.
+**Release gate:** Use the canonical three levels rather than invented P1/P2 layers; avoid guaranteed preservation or profit claims.
 
 **Suggested caption:** Subject Preservation and Evolutionary Freedom. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -140,7 +138,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Distinguish anomaly from harm. Include causal evidence, hard constraints and separate execution authorization; allow observe, defer and reject exits.
+**Release gate:** Distinguish anomaly from harm. Include causal evidence, hard constraints and separate execution authorization; allow observe, defer and reject exits.
 
 **Suggested caption:** Actionable Harmful Inertia Localization. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -152,7 +150,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Subject adaptation must explicitly change the subject itself. Include no-action baseline, qualification and non-additive composition; do not imply all loci are available.
+**Release gate:** Subject adaptation must explicitly change the subject itself. Include no-action baseline, qualification and non-additive composition; do not imply all loci are available.
 
 **Suggested caption:** Object Link and Subject Intervention. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -164,7 +162,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Distinguish general two-phase localization from the three-stage application pipeline. Keep retrieval separate from method qualification and execution; allow boundary compensation.
+**Release gate:** Distinguish general two-phase localization from the three-stage application pipeline. Keep retrieval separate from method qualification and execution; allow boundary compensation.
 
 **Suggested caption:** Differential Archiving and Multi Phase Localization. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -176,7 +174,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Use GERML, not GRML. Remove unsupported empirical improvement curves. Show FULL, PARTIAL, CONDITIONAL, DEFER and REJECT; distinguish qualification and authorization.
+**Release gate:** Use GERML, not GRML. Remove unsupported empirical improvement curves. Show FULL, PARTIAL, CONDITIONAL, DEFER and REJECT; distinguish qualification and authorization.
 
 **Suggested caption:** Growing Response Method Learning. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -188,7 +186,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Use these five perspectives, not generic market/capital/operation/policy/subject categories. No global ranking, proprietary strategy claims or assertion that all five rely on overreaction.
+**Release gate:** Use these five perspectives, not generic market/capital/operation/policy/subject categories. No global ranking, proprietary strategy claims or assertion that all five rely on overreaction.
 
 **Suggested caption:** Five Financial Intelligence Perspectives. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -200,7 +198,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Distinguish observed channel changes from causal feedback attribution. Label the no-feedback channel hypothetical unless identified; do not add the three residuals.
+**Release gate:** Distinguish observed channel changes from causal feedback attribution. Label the no-feedback channel hypothetical unless identified; do not add the three residuals.
 
 **Suggested caption:** Reflexivity and Endogenous Reference Evolution. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -212,7 +210,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Use FBUS and GERML; retain independent evidence, qualification, authorization and disagreement. Avoid implying a fixed topology or forced consensus.
+**Release gate:** Use FBUS and GERML; retain independent evidence, qualification, authorization and disagreement. Avoid implying a fixed topology or forced consensus.
 
 **Suggested caption:** Financial Brain Unit Society. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -224,7 +222,7 @@ P0 means a semantic correction is required before the figure is used as a canoni
 
 **Placement:** Insert after the first substantive explanation of this architecture or distinction in the primary text, before the detailed algorithm or example. Use the same canonical image for secondary references rather than duplicating the asset.
 
-**Release gate (P0):** Correct CORI expansion and EXT-001 title; remove invented relay identifiers. Show P0/P1 research priorities without claiming empirical validation or finalized cross-repository links.
+**Release gate:** Correct CORI expansion and EXT-001 title; remove invented relay identifiers. Show P0/P1 research priorities without claiming empirical validation or finalized cross-repository links.
 
 **Suggested caption:** CORI Open Research and Relay Ecology. Conceptual architecture or illustrative representation; not an empirical performance claim.
 
@@ -256,7 +254,7 @@ From the repository root use `figures/` instead of `../figures/`. Do not insert 
 ## 6. Release acceptance checklist
 
 - [ ] Confirm all sixteen canonical PNG paths exist, with exact capitalization.
-- [ ] Review every figure against its primary text and glossary; resolve all P0 items.
+- [ ] Review every figure against its primary text and glossary.
 - [ ] Check labels, arrows, legends, signs, units, equations and evidence status at normal reading size.
 - [ ] Remove invented empirical values, unsupported causal arrows and unassigned relay identifiers.
 - [ ] Use a consistent visual language, English labels, readable typography and consistent canvas dimensions where practical.

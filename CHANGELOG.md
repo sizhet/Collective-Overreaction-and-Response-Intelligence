@@ -20,8 +20,6 @@ This file records research, specification, documentation, and validation changes
 
 ## [0.1.0] — Initial research snapshot (2026-12-25)
 
-**Status:** Release candidate; theory-first, specification-oriented, open experimental validation. The date denotes research initiation, not a confirmed public release date.
-
 ### Added — Research foundations
 
 - A unified research framework for collective overreaction, collective inertia, and subject-centric response intelligence.

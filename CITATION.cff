@@ -51,3 +51,6 @@ keywords:
   - Brain Unit Society
   - Collective Method Learning
 # Add repository-code, doi, date-released, and license after confirmation.
+license: Apache-2.0
+date-released: '2026-12-25'
+repository-code: https://github.com/sizhet/Collective-Overreaction-and-Response-Intelligence
