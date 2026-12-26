@@ -21,3 +21,5 @@ Researchers are invited to explore independent contributions in event-residual r
 Preserve useful inertia. Localize subject-specific harm. Qualify the smallest useful response. Let independently verified residuals grow the next generation of intelligence.
 
 Keywords: Structural Intelligence; Collective Overreaction; Collective Inertia; Subject-Preservation Intelligence; Differential Archiving; Event-Residual Encoding; Method Learning; GERML; Growing Actionability; Brain Unit Society.
+
+DOI: 10.5281/zenodo.25646235

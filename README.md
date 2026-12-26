@@ -344,7 +344,7 @@ Release preparation must verify figure terminology, formulas, evidence labels, r
 **Version:** v0.1.0 (conceptual research collection)  
 **License:** Apache-2.0
 
-**DOI:** TBD
+**DOI:** 10.5281/zenodo.25646235
 
 ---
 

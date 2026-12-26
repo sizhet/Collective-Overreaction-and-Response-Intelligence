@@ -20,6 +20,8 @@ This file records research, specification, documentation, and validation changes
 
 ## [0.1.0] — Initial research snapshot (2026-12-25)
 
+**DOI:** 10.5281/zenodo.25646235
+
 ### Added — Research foundations
 
 - A unified research framework for collective overreaction, collective inertia, and subject-centric response intelligence.
