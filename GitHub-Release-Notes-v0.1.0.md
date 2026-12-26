@@ -4,7 +4,7 @@
 
 *From Collective Inertia and Subject Preservation to Differential Archiving, Growing Response Methods, and Multi-Perspective Intelligence Ecology*
 
-**DBM-SI Research Series No. 119 | Version 0.1.0 | Research initiated December 22, 2026**
+**DBM-SI Research Series No. 119 | Version 0.1.0 | Research initiated December 25, 2026**
 
 [GitHub repository](https://github.com/sizhet/Collective-Overreaction-and-Response-Intelligence)
 
