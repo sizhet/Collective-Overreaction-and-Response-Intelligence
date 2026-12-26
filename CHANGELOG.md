@@ -18,7 +18,7 @@ This file records research, specification, documentation, and validation changes
 - Record the actual publication date, release tag, and DOI only when confirmed.
 - Prepare the RIMTE-SI research pointer and the MCPMA-2027 GERML companion Relay Piece separately. Their formal identifiers and publication status remain open.
 
-## [0.1.0] — Initial research snapshot (2026-12-22)
+## [0.1.0] — Initial research snapshot (2026-12-25)
 
 **Status:** Release candidate; theory-first, specification-oriented, open experimental validation. The date denotes research initiation, not a confirmed public release date.
 

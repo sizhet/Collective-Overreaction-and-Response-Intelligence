@@ -3,7 +3,7 @@
 **Collective Overreaction and Response Intelligence (CORI)**  
 *From Collective Inertia and Subject Preservation to Differential Archiving, Growing Response Methods, and Multi-Perspective Intelligence Ecology*
 
-**DBM-SI No. 119 · v0.1.0 · 2026-12-22**  
+**DBM-SI No. 119 · v0.1.0 · 2026-12-25**  
 **Status:** Research terminology, proposed structures and specification conventions; not an empirical certification.
 
 ## 1. Purpose and usage
